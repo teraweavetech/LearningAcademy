@@ -1,0 +1,60 @@
+site_name: My Project Documentation
+site_description: Official documentation, tutorials, and technical reference
+site_author: Your Name
+site_url: https://teraweavetechnologies.github.io/LearningAcademy/
+repo_url: https://github.com/teraweavetech/LearningAcademy
+repo_name: teraweavetech/LearningAcademy
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Overview: getting-started.md
+      - Installation: installation.md
+  - Tutorials:
+      - First Tutorial: tutorials/first-tutorial.md
+  - Guides:
+      - User Guide: guides/user-guide.md
+  - Reference:
+      - API Reference: reference/api.md
+  - About: about.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
